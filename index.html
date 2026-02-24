@@ -44,15 +44,34 @@
             <span class="brand-tag">Barber Shop Zagreb</span>
           </div>
         </div>
-        <nav class="nav">
+        <nav class="nav" id="site-nav">
           <a href="#usluge">Usluge</a>
           <a href="#barberi">Barberi</a>
           <a href="#lokacije">Lokacije</a>
           <a href="#recenzije">Recenzije</a>
         </nav>
-        <a class="btn btn-ghost" href="#cta">Zakaži termin</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="sr-only">Otvori izbornik</span>
+        </button>
+        <a class="btn btn-ghost header-cta" href="#cta" aria-label="Zakaži termin">
+          <span class="header-cta-icon" aria-hidden="true"></span>
+          <span class="header-cta-text">Zakaži termin</span>
+        </a>
       </div>
     </header>
+    <div class="nav-overlay" data-nav-close></div>
+    <a class="btn btn-ghost mobile-cta" href="#cta" aria-label="Zakaži termin">
+      <span class="mobile-cta-icon" aria-hidden="true"></span>
+      <span class="sr-only">Zakaži termin</span>
+    </a>
 
     <main>
       <section class="hero" id="hero">
@@ -652,9 +671,11 @@
             <p>Precizno šišanje, profesionalna usluga i atmosfera koja podiže.</p>
           </div>
           <div class="review-grid">
-            <div class="review-column">
-              <div class="review-track review-down">
-                <div class="review-set">
+            <div class="review-stack">
+              <div class="review-location">Dubrava</div>
+              <div class="review-column">
+                <div class="review-track review-down">
+                  <div class="review-set">
                   <article class="review-card">
                     <p>
                       <span class="quote-mark">“</span>Prvi put sam došao na šišanje
@@ -708,7 +729,7 @@
                     <span>— Damir · Dubrava</span>
                   </article>
                 </div>
-                <div class="review-set" aria-hidden="true">
+                  <div class="review-set" aria-hidden="true">
                   <article class="review-card">
                     <p>
                       <span class="quote-mark">“</span>Prvi put sam došao na šišanje
@@ -761,12 +782,15 @@
                     </p>
                     <span>— Damir · Dubrava</span>
                   </article>
+                  </div>
                 </div>
               </div>
             </div>
-            <div class="review-column">
-              <div class="review-track review-up review-delay review-mid">
-                <div class="review-set">
+            <div class="review-stack">
+              <div class="review-location">Voltino</div>
+              <div class="review-column">
+                <div class="review-track review-up review-delay review-mid">
+                  <div class="review-set">
                   <article class="review-card">
                     <p>
                       <span class="quote-mark">“</span>Prije neki dan vidjela sam da
@@ -826,7 +850,7 @@
                     <span>— Ranko · Voltino</span>
                   </article>
                 </div>
-                <div class="review-set" aria-hidden="true">
+                  <div class="review-set" aria-hidden="true">
                   <article class="review-card">
                     <p>
                       <span class="quote-mark">“</span>Prije neki dan vidjela sam da
@@ -885,12 +909,15 @@
                     </p>
                     <span>— Ranko · Voltino</span>
                   </article>
+                  </div>
                 </div>
               </div>
             </div>
-            <div class="review-column">
-              <div class="review-track review-down">
-                <div class="review-set">
+            <div class="review-stack">
+              <div class="review-location">Dankovečka</div>
+              <div class="review-column">
+                <div class="review-track review-down">
+                  <div class="review-set">
                   <article class="review-card">
                     <p>
                       <span class="quote-mark">“</span>Evo da pohvalim La Barbieru i
@@ -947,7 +974,7 @@
                     <span>— Petar · Dankovečka</span>
                   </article>
                 </div>
-                <div class="review-set" aria-hidden="true">
+                  <div class="review-set" aria-hidden="true">
                   <article class="review-card">
                     <p>
                       <span class="quote-mark">“</span>Evo da pohvalim La Barbieru i
@@ -1003,6 +1030,7 @@
                     </p>
                     <span>— Petar · Dankovečka</span>
                   </article>
+                  </div>
                 </div>
               </div>
             </div>
